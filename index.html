@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Hacked By #irKhalid</title>
+<style>
+  /* استيراد الخطوط */
+  @import url('https://fonts.googleapis.com/css2?family=Orbitron&display=swap');
+  @import url('https://fonts.googleapis.com/css2?family=Roboto+Mono&display=swap');
+  @import url('https://fonts.googleapis.com/css2?family=Cairo&display=swap'); /* خط عربي واضح */
+
+  /* خلفية أرقام تنزل */
+  body, html {
+    margin: 0;
+    padding: 0;
+    background-color: #000;
+    overflow: hidden;
+    color: #ff6600; /* لون برتقالي */
+    font-family: 'Roboto Mono', monospace;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  canvas {
+    position: fixed;
+    top: 0; left: 0;
+    width: 100vw;
+    height: 100vh;
+    z-index: 0;
+  }
+
+  .container {
+    position: relative;
+    z-index: 10;
+    max-width: 400px; /* صغر البوكس */
+    margin: auto;
+    padding: 15px 20px; /* تقليل الحشو */
+    text-align: center;
+    background: rgba(40, 10, 0, 0.75); /* خلفية شفافة برتقالية داكنة */
+    border-radius: 15px;
+    box-shadow:
+      0 0 10px #ff6600,
+      0 0 20px #ff6600,
+      0 0 30px #ff6600;
+  }
+
+  /* تأثير توهج النص برتقالي */
+  .glow-orange {
+    color: #ff6600;
+    text-shadow:
+      0 0 5px #ff6600,
+      0 0 10px #ff6600,
+      0 0 20px #ff6600,
+      0 0 40px #ff6600;
+  }
+
+  h1 {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 2.8rem; /* تصغير الخط */
+    margin: 10px 0;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+  }
+
+  h2 {
+    font-size: 1.2rem;
+    font-weight: 400;
+    margin: 10px 0 25px 0;
+  }
+
+  .small-text {
+    font-size: 0.75rem; /* تصغير الخط */
+    margin-bottom: 12px;
+    line-height: 1.4;
+    font-family: 'Cairo', sans-serif; /* خط عربي واضح */
+  }
+
+  .ip-box {
+    border: 1px solid #ff6600;
+    border-radius: 6px;
+    padding: 8px 12px;
+    margin: 15px 0;
+    font-size: 0.85rem; /* تصغير */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .ip-box img {
+    max-width: 100%;
+    border-radius: 8px;
+    box-shadow: 0 0 10px #ff6600;
+  }
+
+  /* أزرار */
+  .buttons {
+    margin: 15px 0;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+  }
+
+  .btn {
+    border: 1px solid #ff6600;
+    color: #ff6600;
+    background: transparent;
+    padding: 6px 12px;
+    cursor: pointer;
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    font-family: 'Orbitron', sans-serif;
+    border-radius: 3px;
+    box-shadow:
+      0 0 5px #ff6600,
+      0 0 10px #ff6600;
+    transition: 0.3s ease;
+  }
+
+  .btn:hover {
+    background-color: #ff6600;
+    color: #000;
+  }
+
+  /* العد التنازلي */
+  #countdown {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 3rem; /* تصغير */
+    margin-top: 30px;
+    color: #ff6600;
+    text-shadow:
+      0 0 10px #ff6600,
+      0 0 20px #ff6600;
+  }
+
+  /* الصورة */
+  .avatar {
+    width: 120px; /* تصغير الصورة */
+    height: 120px;
+    margin: auto;
+    margin-bottom: 12px;
+    border: 2px solid #ff6600;
+    border-radius: 12px;
+    box-shadow:
+      0 0 10px #ff6600,
+      0 0 20px #ff6600;
+    object-fit: cover;
+  }
+
+  .message-box {
+    border: 1px solid #ff6600;
+    border-radius: 10px;
+    padding: 8px 16px;
+    margin: 10px 0 18px 0;
+    font-size: 1rem;
+    font-weight: 700;
+    line-height: 1.5;
+    box-shadow:
+      0 0 5px #ff6600,
+      0 0 10px #ff6600;
+    display: inline-block;
+    font-family: 'Cairo', sans-serif; /* خط عربي واضح */
+  }
+</style>
+</head>
+<body>
+
+<canvas id="matrix"></canvas>
+
+<div class="container" role="main" aria-label="Hacked message">
+
+  <img src="13092f2f-2678-451a-9d9b-f9232ec0c6e1.png" alt="Avatar Itachi" class="avatar" onerror="this.style.display='none'" />
+
+  <div class="message-box glow-orange" dir="rtl" lang="ar" aria-live="polite" aria-atomic="true">
+    الي يعاديني، هذا مصيركم.<br>
+  </div>
+
+  <h1 class="glow-orange">HACKED BY<br>Elite</h1>
+
+  <p class="small-text glow-orange">
+    Your server is full of exploits.<br>
+    Wanna know how I did it? Wanna do it too? DM me on Discord<br>
+    by 3bwi
+  </p>
+
+  <!-- هنا بدل الـ IP والعنوان صورة -->
+  <div class="ip-box glow-orange" role="contentinfo" aria-label="IP and Location">
+    <img src="https://pbs.twimg.com/profile_images/1526740609448349696/E8_R3E3Y_400x400.jpg" alt="IP and Location Image" />
+  </div>
+
+  <div class="buttons" role="group" aria-label="Messages">
+    <button class="btn" type="button">تهكرنا نجيك سيرفرك ونهينك</button>
+    <button class="btn" type="button">ابـلع مندازي الهطف</button>
+    <button class="btn" type="button">اجل تفول تهكرنا يا الهطف</button>
+    <button class="btn" type="button">ابلع</button>
+    <button class="btn" type="button">ابلع</button>
+  </div>
+
+  <div id="countdown" aria-live="polite" aria-atomic="true">500</div>
+
+</div>
+
+<!-- صوت أغنية تعمل تلقائياً وتكرر -->
+<audio id="bg-audio" autoplay loop>
+  <source src="gg.mp3" type="audio/mpeg" />
+  متصفحك لا يدعم تشغيل الصوت.
+</audio>
+
+<script>
+  // العد التنازلي من 500 ثانية
+  let countdown = 500;
+  const el = document.getElementById('countdown');
+
+  const timer = setInterval(() => {
+    countdown--;
+    if (countdown < 0) {
+      clearInterval(timer);
+      // يمكنك إضافة إعادة توجيه هنا إذا تريد
+      // window.location.href = "https://nazemhlehl.github.io/irKhalid";
+    } else {
+      el.textContent = countdown;
+    }
+  }, 1000);
+
+  // إعداد كانفس وتأثير ماتريكس برتقالي
+  const canvas = document.getElementById('matrix');
+  const ctx = canvas.getContext('2d');
+
+  let width, height;
+  let columns;
+  const fontSize = 14;
+  let drops = [];
+
+  function setupCanvas() {
+    width = window.innerWidth;
+    height = window.innerHeight;
+    canvas.width = width;
+    canvas.height = height;
+    columns = Math.floor(width / fontSize);
+    drops = [];
+    for(let x = 0; x < columns; x++)
+      drops[x] = Math.floor(Math.random() * height / fontSize);
+  }
+
+  setupCanvas();
+
+  function draw() {
+    ctx.fillStyle = 'rgba(0, 0, 0, 0.1)';
+    ctx.fillRect(0, 0, width, height);
+
+    ctx.fillStyle = '#ff6600'; // برتقالي
+    ctx.font = fontSize + 'px monospace';
+
+    for(let i = 0; i < drops.length; i++) {
+      const text = Math.random() > 0.5 ? '0' : '1';
+      ctx.fillText(text, i * fontSize, drops[i] * fontSize);
+
+      if(drops[i] * fontSize > height && Math.random() > 0.975)
+        drops[i] = 0;
+
+      drops[i]++;
+    }
+  }
+
+  setInterval(draw, 50);
+
+  window.addEventListener('resize', () => {
+    setupCanvas();
+  });
+
+  // محاولة تشغيل الأغنية تلقائياً مع التعامل مع قيود المتصفح
+  const audio = document.getElementById('bg-audio');
+  audio.muted = false;
+  audio.play().catch(() => {
+    audio.muted = true;
+    audio.play();
+  });
+</script>
+
+</body>
+</html>
